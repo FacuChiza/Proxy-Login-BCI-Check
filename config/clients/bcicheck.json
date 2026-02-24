@@ -1,0 +1,35 @@
+{
+  "clientId": "bcicheck",
+  "name": "BCI Check",
+  "domain": "bcicheck",
+  "moodleUrl": "https://campusvirtual.site",
+  "theme": {
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": "#2563eb",
+    "backgroundColor": "#f1f5f9",
+    "boxBackgroundColor": "#ffffff",
+    "textColor": "#1e293b",
+    "logo": "/assets/clients/bcicheck/BCI-color.png",
+    "logoIcon": "/assets/clients/bcicheck/BCI-color.png",
+    "favicon": "/assets/clients/bcicheck/icon.ico",
+    "backgroundImage": null,
+    "fontFamily": "'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif",
+    "borderRadius": "12px",
+    "boxShadow": "0 4px 24px rgba(30, 58, 95, 0.08)"
+  },
+  "texts": {
+    "title": "BCI Check",
+    "subtitle": "Ingresá con tu cuenta para acceder",
+    "usernameLabel": "Usuario",
+    "passwordLabel": "Contraseña",
+    "loginButton": "Ingresar",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "contactSupport": "Contactar soporte",
+    "footerNote": null
+  },
+  "features": {
+    "showForgotPassword": true,
+    "showContactSupport": true,
+    "showRememberMe": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "clientId": "cliente-ejemplo",
+  "name": "Cliente Ejemplo",
+  "domain": "login.tu-dominio.com",
+  "moodleUrl": "https://campusvirtual.site",
+  "theme": {
+    "primaryColor": "#007bff",
+    "secondaryColor": "#6c757d",
+    "backgroundColor": "#f8f9fa",
+    "textColor": "#212529",
+    "logo": null,
+    "backgroundImage": null,
+    "fontFamily": "Arial, sans-serif",
+    "borderRadius": "8px",
+    "boxShadow": "0 2px 10px rgba(0,0,0,0.1)"
+  },
+  "texts": {
+    "title": "Ingresar a Campus Virtual",
+    "subtitle": "Accede con tu cuenta institucional",
+    "usernameLabel": "Usuario",
+    "passwordLabel": "Contraseña",
+    "loginButton": "Iniciar sesión",
+    "forgotPassword": "¿Ha extraviado la contraseña?",
+    "contactSupport": "Ponerse en contacto con soporte del sitio",
+    "footerNote": "Si tienes problemas para ingresar, comunicate con soporte."
+  },
+  "features": {
+    "showForgotPassword": true,
+    "showContactSupport": true,
+    "showRememberMe": false
+  }
+}
+
